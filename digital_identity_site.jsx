@@ -83,8 +83,9 @@ export default function HomePage() {
           👉 Just $5 can get you online with your own blog, store, or portfolio.
           <br />👉 Let’s build your digital identity together!
         </p>
-        <Button size="lg" className="rounded-2xl bg-indigo-600 hover:bg-indigo-700">
-          Start Now
+        <a href="https://linktr.ee/skyforge1" target="_blank" rel="noopener noreferrer">
+          <Button size="lg" className="rounded-2xl bg-indigo-600 hover:bg-indigo-700">
+            Start Now
         </Button>
       </section>
     </div>
